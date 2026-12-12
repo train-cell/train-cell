@@ -1,18 +1,14 @@
-```
- ███  █  █ ████  ███ █   █  ███   ████
-█   █ █ █  █   █  █  █   █ █   █ █
-█████ ██   ████   █  █   █ █   █  ███
-█   █ █ █  █ █    █   █ █  █   █     █
-█   █ █  █ █  █ ███   █    ███  ████
-```
+<p align="center">
+  <img src="./banner.svg" alt="AKRIVOS — train-cell · finswimmer · local-first AI" width="900"/>
+</p>
 
 # John Akrivos · train-cell
 
 **Local-first AI builder & Computer Science student.** I build apps that own their data — iOS apps, AI agents, and my own trained coding models, all running on my own hardware.
 
-🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNIVI)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
+🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNPI)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
 
-🏊 Why **train-cell**? Because I'm a competitive **finswimmer** — technical swimming with monofin & snorkel, the CMAS discipline racing at World Games level. Training and code, same discipline.
+🏊 Why **train-cell**? Because I'm a competitive **finswimmer** — technical swimming with monofin & oxygen cylinder (immersion), and I've raced the 300m underwater event. Training and code, same discipline.
 
 ---
 
@@ -24,7 +20,9 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 
 ## 🏛️ SofosCoder — my own frontier coding model
 
-> *Trained 100% locally on Apple Silicon — M5 Max, 128 GB, MLX. Zero cloud GPUs. My own model, my own rules.*
+> *Trained 100% locally on Apple Silicon — M5 Max, 128 GB, MLX. Zero cloud GPUs. My own model, my own rules, my own benchmarks.*
+
+**SofosCoder isn't a fork or a fine-tune you download — it's mine, end to end.** I post-train frontier MoE models from scratch on my own machine: SFT runs that never overfit, lossless weight fusion verified bit-by-bit, DPO rounds that beat the base model head-to-head, and benchmark suites I wrote myself. I love running experiments locally — my own benchmarks, my own harnesses, my own data — and pushing **uncensored models** to their limits to see what they can really do.
 
 | | |
 |---|---|
@@ -33,6 +31,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 | ⚔️ **176-trial benchmarks** | **69.3% vs 62.5%** vs pristine base · 6.0× pass-rate at max thinking tier |
 | 💘 **v3.5-DPO** | length-normalized DPO + RPO · loss -19.41% · wins multi-file repo engineering |
 | ⚡ **Native MTP** | 130 tok/s sustained (+22.5% over base) |
+| 🧪 **Local experiments** | my own benchmarks & harnesses · uncensored models pushed to the limit |
 | 📊 **Plus** | hardened benchmark suites · data pipelines · forensic audits |
 
 ---
