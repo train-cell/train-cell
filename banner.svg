@@ -18,9 +18,9 @@
   </defs>
   <rect width="900" height="220" rx="18" fill="url(#bg)"/>
   <g stroke="url(#wave)" stroke-width="3" fill="none" opacity="0.55">
-    <path d="M40 185 q 30 -14 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"/>
-    <path d="M40 197 q 30 -14 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" opacity="0.6"/>
+    <path d="M0 185 q 30 -14 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0"/>
+    <path d="M0 197 q 30 -14 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" opacity="0.6"/>
   </g>
   <text x="450" y="105" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-weight="bold" font-size="64" letter-spacing="6" fill="#58a6ff">AKRIVOS</text>
-  <text x="450" y="150" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="22" letter-spacing="10" fill="#8b949e">train-cell · finswimmer · local-first AI</text>
+  <text x="450" y="150" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="22" letter-spacing="10" fill="#58a6ff">train-cell · finswimmer · local-first AI</text>
 </svg>
