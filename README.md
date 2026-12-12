@@ -12,7 +12,7 @@
 
 🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNIVI)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
 
-🏊 Why **train-cell**? Because I'm a competitive technical swimmer — a **Finn Swimmer** — and the starting block is lane 4. Training and code, same discipline.
+🏊 Why **train-cell**? Because I'm a competitive **finswimmer** — technical swimming with monofin & snorkel, the CMAS discipline racing at World Games level. Training and code, same discipline.
 
 ---
 
