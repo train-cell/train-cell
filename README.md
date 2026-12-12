@@ -10,7 +10,7 @@
 
 **Local-first AI builder & Computer Science student.** I build apps that own their data — iOS apps, AI agents, and my own trained coding models, all running on my own hardware.
 
-🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNIP)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
+🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNIVI)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
 
 ---
 
@@ -18,16 +18,22 @@
 
 I live inside the agent world: I orchestrate multi-agent fleets on local models, maintain a **276+ skill master workspace (Skyd3n HQ)** with ECC directives and architecture guides, and built **CyclopsAgent** — my personal AI assistant that runs my whole AI Lab.
 
+---
+
 ## 🏛️ SofosCoder — my own frontier coding model
 
-**SofosCoder is my personal post-training project: a frontier coding & reasoning model, trained 100% locally on Apple Silicon (M5 Max, 128 GB, MLX — zero cloud GPUs).**
+> *Trained 100% locally on Apple Silicon — M5 Max, 128 GB, MLX. Zero cloud GPUs. My own model, my own rules.*
 
-- **v3.4.2 (production SFT):** 44h+ training run, 680/680 steps, 10.23M supervised tokens — holdout validation loss **-17.27%**, strictly monotonic, zero overfitting
-- **Lossless MoE fusion:** 32,451/32,451 keys merged bit-exact, 310/310 LoRA projections, MoE/MTP/visual weights untouched (SHA-256 verified)
-- **176-trial head-to-head benchmarks:** 69.3% vs 62.5% against the pristine base model; 6.0× pass-rate at max thinking tier
-- **v3.5-DPO:** length-normalized DPO + RPO, validation loss -19.41%, wins on multi-file repository engineering
-- **Native MTP speculative decoding:** 130 tok/s sustained (+22.5% over base)
-- Plus hardened benchmark suites, data pipelines and forensic audits
+| | |
+|---|---|
+| 🧬 **v3.4.2 · production SFT** | 44h+ run · 680/680 steps · 10.23M tokens · holdout loss **-17.27%**, strictly monotonic, zero overfitting |
+| 🔒 **Lossless MoE fusion** | 32,451/32,451 keys bit-exact · 310/310 LoRA projections · MoE/MTP/visual weights SHA-256 verified |
+| ⚔️ **176-trial benchmarks** | **69.3% vs 62.5%** vs pristine base · 6.0× pass-rate at max thinking tier |
+| 💘 **v3.5-DPO** | length-normalized DPO + RPO · loss -19.41% · wins multi-file repo engineering |
+| ⚡ **Native MTP** | 130 tok/s sustained (+22.5% over base) |
+| 📊 **Plus** | hardened benchmark suites · data pipelines · forensic audits |
+
+---
 
 ## 🧠 What I've built & learned across my projects
 
@@ -36,11 +42,25 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 - **Python / FastAPI** — LOGGED.IN athlete digital-twin platform, DevRAR, smart-mars-colony backend
 - **Local LLM training on MLX** — SFT, DPO/RPO, LoRA fusion, MoE architectures, MTP speculative decoding (SofosCoder)
 - **Agent orchestration** — multi-agent governance, skill systems, local STT/TTS pipelines, Meta Ray-Ban DAT capture
-- **TypeScript** — DPS.guide
 
-### 🛠 Tech
+---
 
-`Swift / SwiftUI` · `Rust` · `Python` · `FastAPI` · `TypeScript` · `MLX / local LLMs` · `HealthKit` · `watchOS` · `Meta DAT SDK`
+## 🛠 Tech & Languages
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-53919F?style=for-the-badge&logo=powershell&logoColor=white)
+
+`Swift / SwiftUI` · `Rust` · `Python` · `FastAPI` · `TypeScript` · `JavaScript` · `HTML / CSS` · `C#` · `Kotlin` · `Java` · `Shell` · `PowerShell` · `MLX / local LLMs` · `HealthKit` · `watchOS` · `Meta DAT SDK`
 
 ---
 
