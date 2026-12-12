@@ -8,7 +8,7 @@
 
 🎓 BSc **Computer Science, 3rd year** — [University of Piraeus (UNPI)](https://www.unipi.gr), Piraeus, Greece 🇬🇷
 
-🏊 Why **train-cell**? Because I'm a competitive **finswimmer** — technical swimming with monofin & oxygen cylinder (immersion), and I've raced the 300m underwater event. Training and code, same discipline.
+🏊 Why **train-cell**? Because I'm a competitive **finswimmer** — technical swimming with monofin & oxygen cylinder (immersion). I've raced the 400m underwater event in 2:56. Training and code, same discipline.
 
 ---
 
