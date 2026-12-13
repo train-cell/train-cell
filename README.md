@@ -32,7 +32,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 | 💘 **v3.5-DPO** | length-normalized DPO + RPO · loss -19.41% · wins multi-file repo engineering |
 | ⚡ **Native MTP** | 130 tok/s sustained (+22.5% over base) |
 | 🧪 **Local experiments** | my own benchmarks & harnesses · uncensored models pushed to the limit |
-| 📊 **Plus** | hardened benchmark suites · data pipelines · forensic audits |
+| 📊 **Plus** | hardened benchmark suites ([bench-tc](https://github.com/train-cell/bench-tc)) · data pipelines · forensic audits |
 
 ---
 
@@ -42,6 +42,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 - **Rust** — deterministic core engine for L4NE (PCr race predictor, protocol analytics)
 - **Python / FastAPI** — LOGGED.IN athlete digital-twin platform, DevRAR, smart-mars-colony backend
 - **Local LLM training on MLX** — SFT, DPO/RPO, LoRA fusion, MoE architectures, MTP speculative decoding (SofosCoder)
+- **Deterministic LLM benchmarking ([bench-tc](https://github.com/train-cell/bench-tc))** — open-source 16-pillar / 267-task frontier evaluation harness with 18 deterministic graders, 873-entry coverage matrix, SSE telemetry & TUI for Apple Silicon + frontier APIs
 - **Agent orchestration** — multi-agent governance, skill systems, local STT/TTS pipelines, Meta Ray-Ban DAT capture
 
 ---
@@ -71,6 +72,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 
 | Project | What it is |
 |---|---|
+| [bench-tc](https://github.com/train-cell/bench-tc) | Deterministic, contamination-resistant frontier LLM benchmark harness — 267 tasks, 16 pillars, 18 graders, SSE telemetry & TUI for Apple Silicon (oMLX/Splash) + frontier APIs |
 | [R0lling](https://github.com/train-cell/R0lling) | Local-first lifelogger & AI assistant for Meta Glasses Gen 2 & iPhone |
 | [DIATROFIPROJECT](https://github.com/train-cell/DIATROFIPROJECT) | Offline-first iOS nutrition, supplement, recovery & energy rhythm assistant |
 | [DPS.guide](https://github.com/train-cell/DPS.guide) | Developer productivity guide — TypeScript |
