@@ -68,17 +68,17 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 
 ### 📌 Projects
 
-**Public**
+**Open Source** *(PRs, Issues & Discussions welcome!)*
 
-| Project | What it is |
-|---|---|
-| [bench-tc](https://github.com/train-cell/bench-tc) | Deterministic, contamination-resistant frontier LLM benchmark harness — 267 tasks, 16 pillars, 18 graders, SSE telemetry & TUI for Apple Silicon (oMLX/Splash) + frontier APIs |
-| [R0lling](https://github.com/train-cell/R0lling) | Local-first lifelogger & AI assistant for Meta Glasses Gen 2 & iPhone |
-| [DIATROFIPROJECT](https://github.com/train-cell/DIATROFIPROJECT) | Offline-first iOS nutrition, supplement, recovery & energy rhythm assistant |
-| [DPS.guide](https://github.com/train-cell/DPS.guide) | Developer productivity guide — TypeScript |
-| [DevRAR](https://github.com/train-cell/DevRAR) | Your AI coding, rated and wrapped — local-first dev recap |
-| [smart-mars-colony](https://github.com/train-cell/smart-mars-colony) | University project: Smart Mars Colony backend (FastAPI, physics models) |
-| [l4ne-train-legal](https://github.com/train-cell/l4ne-train-legal) | Privacy policy, terms & support pages for L4NE Train |
+| Project | Stack | What it is |
+|---|---|---|
+| [bench-tc](https://github.com/train-cell/bench-tc) | `Python` · `MLX` · `TUI` | Deterministic, contamination-resistant frontier LLM benchmark harness — 267 tasks, 16 pillars, 18 graders, SSE telemetry & TUI for Apple Silicon (oMLX/Splash) + frontier APIs |
+| [R0lling](https://github.com/train-cell/R0lling) | `Swift` · `iOS` · `Python` | Local-first lifelogger & AI assistant for Meta Glasses Gen 2 & iPhone (Meta DAT SDK, encrypted vault, Obsidian export, local bridge) |
+| [DIATROFIPROJECT](https://github.com/train-cell/DIATROFIPROJECT) | `Swift 6` · `SwiftUI` · `HealthKit` | Offline-first iOS athletic nutrition, supplement, Apple Watch recovery & energy rhythm assistant with Gemini BYOK coach |
+| [DPS.guide](https://github.com/train-cell/DPS.guide) | `TypeScript` · `PWA` · `Capacitor` | Local-first AI study assistant for Open eClass & Moodle (PWA, Android & iOS, AES-256-GCM vault, offline OCR, Ollama/Gemini tutor) |
+| [DevRAR](https://github.com/train-cell/DevRAR) | `Python` · `CLI` · `HTML` | Your AI coding, rated and wrapped — private local-first developer recap for Claude Code, Codex, OpenCode, Gemini CLI & Antigravity |
+| [smart-mars-colony](https://github.com/train-cell/smart-mars-colony) | `Python` · `FastAPI` · `SQLite` | University HCI project: Smart Mars Colony simulation backend with physics models, life support, greenhouses & rover missions |
+| [l4ne-train-legal](https://github.com/train-cell/l4ne-train-legal) | `HTML` · `Pages` | Public Privacy Policy, Terms, Cookies & Support pages for L4NE Train |
 
 **Private**
 
@@ -97,4 +97,4 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 
 *Everything I build runs local-first: no clouds I don't control, no data I don't own.*
 
-**DM if you want to contribute or to help.** 📩
+**Want to contribute or collaborate?** Open an Issue, start a Discussion on any project above, or DM me! 📩
