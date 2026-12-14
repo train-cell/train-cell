@@ -41,6 +41,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 - **Swift 6 / SwiftUI / HealthKit / watchOS** — R0lling (Meta glasses lifelogger), DIAτροφή (nutrition & recovery), L4NE Performance (deterministic training engine), LoggedInWatch (Apple Watch swim training)
 - **Rust** — deterministic core engine for L4NE (PCr race predictor, protocol analytics)
 - **Python / FastAPI** — LOGGED.IN athlete digital-twin platform, DevRAR, smart-mars-colony backend
+- **Kotlin / Jetpack Compose / Android DSP** — [CaveFM](https://github.com/train-cell/CaveFM) (24/7 autonomous underground AI radio APK for any Android 8.0+ device with pure-Kotlin broadcast DSP, Gemini LLM & Native Audio TTS, and Spotify PKCE)
 - **Local LLM training on MLX** — SFT, DPO/RPO, LoRA fusion, MoE architectures, MTP speculative decoding (SofosCoder)
 - **Deterministic LLM benchmarking ([bench-tc](https://github.com/train-cell/bench-tc))** — open-source 16-pillar / 267-task frontier evaluation harness with 18 deterministic graders, 873-entry coverage matrix, SSE telemetry & TUI for Apple Silicon + frontier APIs
 - **Agent orchestration** — multi-agent governance, skill systems, local STT/TTS pipelines, Meta Ray-Ban DAT capture
@@ -62,7 +63,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-53919F?style=for-the-badge&logo=powershell&logoColor=white)
 
-`Swift / SwiftUI` · `Rust` · `Python` · `FastAPI` · `TypeScript` · `JavaScript` · `HTML / CSS` · `C#` · `Kotlin` · `Java` · `Shell` · `PowerShell` · `MLX / local LLMs` · `HealthKit` · `watchOS` · `Meta DAT SDK`
+`Swift / SwiftUI` · `Rust` · `Python` · `FastAPI` · `TypeScript` · `JavaScript` · `HTML / CSS` · `C#` · `Kotlin / Jetpack Compose` · `Java` · `Shell` · `PowerShell` · `MLX / local LLMs` · `HealthKit` · `watchOS` · `Meta DAT SDK`
 
 ---
 
@@ -72,6 +73,7 @@ I live inside the agent world: I orchestrate multi-agent fleets on local models,
 
 | Project | Stack | What it is |
 |---|---|---|
+| [CaveFM](https://github.com/train-cell/CaveFM) | `Kotlin` · `Android` · `DSP` | 24/7 autonomous underground AI radio station — 100% self-contained native Android APK (Jetpack Compose, pure-Kotlin broadcast DSP, Gemini LLM & Native Audio TTS, Spotify PKCE) for any Android 8.0+ device |
 | [bench-tc](https://github.com/train-cell/bench-tc) | `Python` · `MLX` · `TUI` | Deterministic, contamination-resistant frontier LLM benchmark harness — 267 tasks, 16 pillars, 18 graders, SSE telemetry & TUI for Apple Silicon (oMLX/Splash) + frontier APIs |
 | [R0lling](https://github.com/train-cell/R0lling) | `Swift` · `iOS` · `Python` | Local-first lifelogger & AI assistant for Meta Glasses Gen 2 & iPhone (Meta DAT SDK, encrypted vault, Obsidian export, local bridge) |
 | [DIATROFIPROJECT](https://github.com/train-cell/DIATROFIPROJECT) | `Swift 6` · `SwiftUI` · `HealthKit` | Offline-first iOS athletic nutrition, supplement, Apple Watch recovery & energy rhythm assistant with Gemini BYOK coach |
